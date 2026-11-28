@@ -1,12 +1,8 @@
 (function () {
   'use strict';
-  // Every project and profile link is built from these two values.
+  // Profile links are built from this value.
   var GITHUB_USERNAME = 'TahaAlTawil03';
-  var PROJECTS_REPO = 'portfolio-projects';
 
-  document.querySelectorAll('[data-repo]').forEach(function (a) {
-    a.href = 'https://github.com/' + GITHUB_USERNAME + '/' + PROJECTS_REPO + '/tree/main/' + a.getAttribute('data-repo');
-  });
   document.querySelectorAll('[data-github-profile]').forEach(function (a) {
     a.href = 'https://github.com/' + GITHUB_USERNAME;
   });

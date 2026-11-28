@@ -326,7 +326,6 @@ p { margin: 0 0 1em; }
 .project[data-fields~="se"] { --field: #34d399; }
 .project .field-tag { color: var(--field); background: color-mix(in srgb, var(--field) 14%, transparent); }
 .project__body h3 { margin-top: 2px; }
-.project__links { display: flex; gap: 16px; margin-top: 4px; }
 .project__highlights { margin: 0; padding-left: 18px; font-size: 14px; color: var(--text-2); }
 .project__highlights li { margin-bottom: 2px; }
 .is-placeholder-link { pointer-events: none; }
