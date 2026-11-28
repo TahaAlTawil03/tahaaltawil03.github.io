@@ -112,6 +112,8 @@ p { margin: 0 0 1em; }
 .btn--ghost { border-color: var(--border); background: var(--surface); }
 .btn--ghost:hover { transform: translateY(-2px); border-color: var(--text-3); }
 .btn--lg { padding: 16px 26px; font-size: 16px; word-break: break-all; }
+.btn--sm { padding: 8px 14px; font-size: 13px; border-radius: 999px; }
+.project__actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 4px; }
 
 /* Hero */
 .hero { position: relative; padding: calc(var(--nav-h) + 64px) 0 96px; overflow: hidden; }
