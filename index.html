@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Taha Al-Tawil · Software Developer, Web &amp; Mobile</title>
-  <meta name="description" content="Taha Al-Tawil builds typed, tested software: Python developer tools, full-stack TypeScript web apps and Flutter mobile apps. Nine open-source projects, each with CI and 90%+ test coverage.">
+  <meta name="description" content="Taha Al-Tawil builds typed, tested software: full-stack TypeScript web apps, Flutter mobile apps and software-engineering libraries. Seven original projects, each with CI and 90%+ test coverage.">
   <meta name="author" content="Taha Al-Tawil">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://tahaaltawil03.github.io/">
@@ -13,14 +13,14 @@
   <meta property="og:site_name" content="Taha Al-Tawil">
   <meta property="og:url" content="https://tahaaltawil03.github.io/">
   <meta property="og:title" content="Taha Al-Tawil · Software Developer, Web &amp; Mobile">
-  <meta property="og:description" content="Nine original, tested projects across software engineering, web development and mobile apps.">
+  <meta property="og:description" content="Seven original, tested projects across software engineering, web development and mobile apps.">
   <meta property="og:image" content="https://tahaaltawil03.github.io/assets/img/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Taha Al-Tawil, Software Developer, Web and Mobile">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Taha Al-Tawil · Software Developer, Web &amp; Mobile">
-  <meta name="twitter:description" content="Nine original, tested projects across software engineering, web development and mobile apps.">
+  <meta name="twitter:description" content="Seven original, tested projects across software engineering, web development and mobile apps.">
   <meta name="twitter:image" content="https://tahaaltawil03.github.io/assets/img/og-image.png">
 
   <meta name="theme-color" content="#0b1117">
@@ -93,7 +93,7 @@
             <a class="btn btn--ghost" href="#contact">Get in touch</a>
           </div>
           <ul class="hero__stats" aria-label="Highlights">
-            <li><strong>9</strong><span>Original open-source projects</span></li>
+            <li><strong>7</strong><span>Original open-source projects</span></li>
             <li><strong>180+</strong><span>Automated tests</span></li>
             <li><strong>90%+</strong><span>Line coverage, enforced in CI</span></li>
           </ul>
@@ -177,7 +177,7 @@
         <div class="section-head">
           <p class="kicker">03 — Projects</p>
           <h2 id="projects-title">Selected projects</h2>
-          <p class="section-sub">Nine original projects, three per field. Each has strict types, linting, tests with 90%+ coverage, a CI pipeline, screenshots and a README.</p>
+          <p class="section-sub">Seven original projects across software engineering, web and mobile. Each has strict types, linting, tests with 90%+ coverage, a CI pipeline, screenshots and a README.</p>
         </div>
 
         <div class="filters" role="group" aria-label="Filter projects by field">
@@ -188,6 +188,23 @@
         </div>
 
         <div class="projects-grid" id="projects-grid" aria-live="polite">
+          <article class="project" data-fields="se">
+            <div class="project__media"><img src="assets/img/projects/search-engine.webp" width="960" height="600" loading="lazy" decoding="async" alt="Harf search UI showing BM25-ranked hits for kitchen display with highlighted matches and index stats."></div>
+            <div class="project__body">
+              <div class="project__meta"><span class="field-tag">Software Engineering</span></div>
+              <h3>Harf · Search engine</h3>
+              <p>A full-text search engine with inverted indexing, BM25 ranking, typo tolerance and Arabic + English text handling — plus a search UI.</p>
+              <ul class="project__highlights">
+                <li>Typed core: tokenizer, inverted index, BM25 and bounded fuzzy expansion</li>
+                <li>Coverage gates and a browser demo over a bilingual sample corpus</li>
+              </ul>
+              <ul class="tags"><li>TypeScript</li><li>BM25</li><li>React</li><li>Vitest</li></ul>
+              <div class="project__actions">
+                <a class="btn btn--primary btn--sm" href="https://tahaaltawil03.github.io/demos/search-engine/" target="_blank" rel="noopener" aria-label="Open the Harf full-text search engine live demo in a new tab">Live demo<span class="sr-only"> (opens in a new tab)</span></a>
+              </div>
+            </div>
+          </article>
+
           <article class="project" data-fields="se">
             <div class="project__media"><img src="assets/img/projects/job-queue.webp" width="960" height="600" loading="lazy" decoding="async" alt="Relay monitoring dashboard showing queue metrics, per-queue depth bars and a filtered job table with a dead-letter entry."></div>
             <div class="project__body">
@@ -202,20 +219,6 @@
               <div class="project__actions">
                 <a class="btn btn--primary btn--sm" href="https://tahaaltawil03.github.io/demos/job-queue/" target="_blank" rel="noopener" aria-label="Open the Relay distributed job queue live demo in a new tab">Live demo<span class="sr-only"> (opens in a new tab)</span></a>
               </div>
-            </div>
-          </article>
-
-          <article class="project" data-fields="se">
-            <div class="project__media"><img src="assets/img/projects/kvlog.webp" width="960" height="600" loading="lazy" decoding="async" alt="Terminal session storing, reading and compacting keys with the kvlog command line tool."></div>
-            <div class="project__body">
-              <div class="project__meta"><span class="field-tag">Software Engineering</span></div>
-              <h3>kvlog</h3>
-              <p>An embeddable key-value store built on an append-only log, Bitcask-style. It has an in-memory index, CRC-checked records, crash recovery and compaction.</p>
-              <ul class="project__highlights">
-                <li>Recovers safely from torn writes at the end of the log</li>
-                <li>Typed Python library and CLI, mypy strict, 99% coverage</li>
-              </ul>
-              <ul class="tags"><li>Python</li><li>Storage engines</li><li>mypy</li><li>pytest</li></ul>
             </div>
           </article>
 
@@ -301,34 +304,6 @@
               <div class="project__actions">
                 <a class="btn btn--primary btn--sm" href="https://tahaaltawil03.github.io/demos/offline-inventory/" target="_blank" rel="noopener" aria-label="Open the Dukkan offline inventory and POS live demo in a new tab">Live demo<span class="sr-only"> (opens in a new tab)</span></a>
               </div>
-            </div>
-          </article>
-
-          <article class="project" data-fields="mobile">
-            <div class="project__media"><img src="assets/img/projects/habit-streaks.webp" width="960" height="600" loading="lazy" decoding="async" alt="Habit Streaks on two phones: today's habits with weekly check-ins, and a 12-week calendar for one habit."></div>
-            <div class="project__body">
-              <div class="project__meta"><span class="field-tag">Mobile Apps</span></div>
-              <h3>Habit Streaks</h3>
-              <p>A daily habit tracker with one-tap check-ins, current and best streaks, a 30-day completion rate and a 12-week calendar heatmap.</p>
-              <ul class="project__highlights">
-                <li>Date logic stays correct across time-zone and daylight-saving changes</li>
-                <li>28 tests, 99% coverage</li>
-              </ul>
-              <ul class="tags"><li>Flutter</li><li>Dart</li><li>State management</li><li>Persistence</li></ul>
-            </div>
-          </article>
-
-          <article class="project" data-fields="mobile">
-            <div class="project__media"><img src="assets/img/projects/focus-timer.webp" width="960" height="600" loading="lazy" decoding="async" alt="Focus Timer on two phones showing a Pomodoro countdown ring in light and dark themes."></div>
-            <div class="project__body">
-              <div class="project__meta"><span class="field-tag">Mobile Apps</span></div>
-              <h3>Focus Timer</h3>
-              <p>A Pomodoro timer with focus and break phases, configurable lengths, session history and weekly focus stats.</p>
-              <ul class="project__highlights">
-                <li>The timer keeps accurate time even when the app is paused in the background</li>
-                <li>32 tests with an injected clock, 100% coverage</li>
-              </ul>
-              <ul class="tags"><li>Flutter</li><li>Dart</li><li>State machine</li><li>Animation</li></ul>
             </div>
           </article>
         </div>
