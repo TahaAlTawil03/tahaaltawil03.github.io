@@ -248,16 +248,19 @@
           </article>
 
           <article class="project" data-fields="web">
-            <div class="project__media"><img src="assets/img/projects/linkly.webp" width="960" height="600" loading="lazy" decoding="async" alt="Linkly web app: a form to shorten a URL, a list of links and a click chart for one link."></div>
+            <div class="project__media"><img src="assets/img/projects/clinic-queue.webp" width="960" height="600" loading="lazy" decoding="async" alt="Nura waiting-room display showing now serving ticket #2 and the up-next queue."></div>
             <div class="project__body">
               <div class="project__meta"><span class="field-tag">Web Development</span></div>
-              <h3>Linkly</h3>
-              <p>A full-stack URL shortener with custom aliases, click analytics and a 7-day chart. The REST API runs on Node.js with no framework.</p>
+              <h3>Nura · Clinic booking &amp; queue</h3>
+              <p>Appointments against doctor schedules, front-desk check-in with queue tickets, a live waiting-room screen and SMS-style reminders.</p>
               <ul class="project__highlights">
-                <li>Rate limiting, a strict CSP, body limits and atomic file storage</li>
-                <li>23 tests across domain, service and HTTP layers</li>
+                <li>Conflict-aware booking from weekly schedules; one consultation at a time per doctor</li>
+                <li>Typed monorepo: React, Fastify, PostgreSQL, role permissions and coverage gates</li>
               </ul>
-              <ul class="tags"><li>TypeScript</li><li>Node.js</li><li>REST API</li><li>Security</li></ul>
+              <ul class="tags"><li>TypeScript</li><li>React</li><li>Node.js</li><li>PostgreSQL</li></ul>
+              <div class="project__actions">
+                <a class="btn btn--primary btn--sm" href="https://tahaaltawil03.github.io/demos/clinic-queue/" target="_blank" rel="noopener" aria-label="Open the Nura Clinic booking and live queue demo in a new tab">Live demo<span class="sr-only"> (opens in a new tab)</span></a>
+              </div>
             </div>
           </article>
 
