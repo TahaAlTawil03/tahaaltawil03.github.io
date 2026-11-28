@@ -189,16 +189,19 @@
 
         <div class="projects-grid" id="projects-grid" aria-live="polite">
           <article class="project" data-fields="se">
-            <div class="project__media"><img src="assets/img/projects/changelog-forge.webp" width="960" height="600" loading="lazy" decoding="async" alt="Terminal running changelog-forge: it reads a git history and prints the next version and a Markdown changelog."></div>
+            <div class="project__media"><img src="assets/img/projects/job-queue.webp" width="960" height="600" loading="lazy" decoding="async" alt="Relay monitoring dashboard showing queue metrics, per-queue depth bars and a filtered job table with a dead-letter entry."></div>
             <div class="project__body">
               <div class="project__meta"><span class="field-tag">Software Engineering</span></div>
-              <h3>changelog-forge</h3>
-              <p>A CLI that reads Conventional Commits from git history, works out the next semantic version and writes a grouped Markdown changelog.</p>
+              <h3>Relay · Job queue</h3>
+              <p>A distributed job queue with priority claiming, exponential retries, scheduled jobs, a dead-letter queue and a live monitoring dashboard.</p>
               <ul class="project__highlights">
-                <li>Parser, versioning and renderer are pure, typed functions (mypy strict)</li>
-                <li>14 tests, including end-to-end runs against real git repositories</li>
+                <li>Typed core: claim order, backoff, DLQ and synthetic-clock scheduling</li>
+                <li>Coverage gates and a browser dashboard demo with sample workers</li>
               </ul>
-              <ul class="tags"><li>Python</li><li>Git</li><li>CLI</li><li>SemVer</li></ul>
+              <ul class="tags"><li>TypeScript</li><li>Queues</li><li>React</li><li>Vitest</li></ul>
+              <div class="project__actions">
+                <a class="btn btn--primary btn--sm" href="https://tahaaltawil03.github.io/demos/job-queue/" target="_blank" rel="noopener" aria-label="Open the Relay distributed job queue live demo in a new tab">Live demo<span class="sr-only"> (opens in a new tab)</span></a>
+              </div>
             </div>
           </article>
 
