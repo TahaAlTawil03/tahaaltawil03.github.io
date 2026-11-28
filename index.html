@@ -217,16 +217,19 @@
           </article>
 
           <article class="project" data-fields="se">
-            <div class="project__media"><img src="assets/img/projects/notes-api-devops.webp" width="960" height="600" loading="lazy" decoding="async" alt="Terminal calling the Notes API with curl: health check, create, update, validation error and search."></div>
+            <div class="project__media"><img src="assets/img/projects/timetable-solver.webp" width="960" height="600" loading="lazy" decoding="async" alt="Aula week grid showing conflict-free course placements across Monday to Friday."></div>
             <div class="project__body">
               <div class="project__meta"><span class="field-tag">Software Engineering</span></div>
-              <h3>Notes API</h3>
-              <p>A Flask REST API built like a production service: an app factory, validation with clear 422 errors, pagination and search, a multi-stage Docker image and CI.</p>
+              <h3>Aula · Timetable solver</h3>
+              <p>A constraint solver that schedules courses, rooms and instructors with no clashes — then shows the week on a visual timetable.</p>
               <ul class="project__highlights">
-                <li>Non-root container image with a health check</li>
-                <li>11 API tests, typed with mypy strict, 99% coverage</li>
+                <li>Backtracking CSP with forward checking and MRV ordering</li>
+                <li>Typed core library, coverage gates and a browser week-grid demo</li>
               </ul>
-              <ul class="tags"><li>Python</li><li>Flask</li><li>Docker</li><li>GitHub Actions</li></ul>
+              <ul class="tags"><li>TypeScript</li><li>CSP</li><li>React</li><li>Vitest</li></ul>
+              <div class="project__actions">
+                <a class="btn btn--primary btn--sm" href="https://tahaaltawil03.github.io/demos/timetable-solver/" target="_blank" rel="noopener" aria-label="Open the Aula university timetable solver live demo in a new tab">Live demo<span class="sr-only"> (opens in a new tab)</span></a>
+              </div>
             </div>
           </article>
 
